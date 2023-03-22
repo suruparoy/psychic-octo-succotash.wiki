@@ -3,10 +3,15 @@ Minimalist art is generally featured with clean lines, and patterns drawn by usi
 ## Different types of Minimalist art
 Minimalist wall art typically features simple designs. This type of art can be categorized as follows:
 1. Geometric Shapes: As the name suggests, this category of art definitely consists of different shapes like circles, triangles, and squares arranged in a Minimalist design.
-2. Typography: This category of Minimalist art is featured by single word or phrase written using some specific font style like the “Reach for the Stars Minimalist Modern Art poster Print” as shown below:   
+2. Typography: This category of Minimalist art is featured by single word or phrase written using some specific font style like the “Reach for the Stars Minimalist Modern Art poster Print” as shown below:
+
+<p align ="center"><img src="https://github.com/suruparoy/psychic-octo-succotash/blob/main/Typography.png"></p>
+  
 3. Abstract art- This type of art piece is created by using simple brush strokes and limited color pallets.
 4. Line Drawings: This kind of Minimalist art is done by using line drawings.
 5. Nature Photography: Minimalist nature photography features a single natural object on a neutral background like the one given below – “Minimalist Agave Minimalist Modern Art Poster Print”. This can create a soothing and calming effect on the eyes of the viewers.
+
+<p align ="center"><img src="https://github.com/suruparoy/psychic-octo-succotash/blob/main/Typography.png"></p>
  
 ## Characteristic features of Minimalist posters
 Some of the Minimalist art prints may depict the culture and the tools that were used by the people in earlier ages. Some of them might depict the lifestyles of people belonging to certain communities, while others might provide some information related to the ancient civilization like the “Marble Arrow Wall Art” or “Tribal Arrow Abstract Art” Minimalist modern art poster.
