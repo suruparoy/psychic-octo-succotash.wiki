@@ -10,9 +10,8 @@ Minimalist wall art typically features simple designs. This type of art can be c
 3. Abstract art- This type of art piece is created by using simple brush strokes and limited color pallets.
 4. Line Drawings: This kind of Minimalist art is done by using line drawings.
 5. Nature Photography: Minimalist nature photography features a single natural object on a neutral background like the one given below – “Minimalist Agave Minimalist Modern Art Poster Print”. This can create a soothing and calming effect on the eyes of the viewers.
+<p align ="center"><img src="https://github.com/suruparoy/psychic-octo-succotash/blob/main/Nature%20photography.png"></p>
 
-<p align ="center"><img src="https://github.com/suruparoy/psychic-octo-succotash/blob/main/Typography.png"></p>
- 
 ## Characteristic features of Minimalist posters
 Some of the Minimalist art prints may depict the culture and the tools that were used by the people in earlier ages. Some of them might depict the lifestyles of people belonging to certain communities, while others might provide some information related to the ancient civilization like the “Marble Arrow Wall Art” or “Tribal Arrow Abstract Art” Minimalist modern art poster.
                                                  
